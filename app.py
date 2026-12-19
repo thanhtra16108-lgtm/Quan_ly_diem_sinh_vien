@@ -109,4 +109,4 @@ ax.set_xlim(0, 10)
 plt.tight_layout()
 st.pyplot(fig)
 
-st.caption("Người tạo: Họ tên của bạn | MSSV: MSSV của bạn")
+st.caption("Người tạo: Võ Thị Thanh Trà | MSSV:051308007355")
